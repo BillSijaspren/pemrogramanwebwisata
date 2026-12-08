@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jelajahi keindahan Pantai Sendang Sikucing, Kendal, Jawa Tengah.">
+    <title>Pantai Sendang Sikucing - Wisata Bahari Kendal</title>
+    <script src="auth.js"></script>
+    <script>Auth.guard();</script>
+    <script>
+        (function () {
+            var r = document.documentElement, t = null;
+            try { t = localStorage.getItem("sendangTheme"); } catch (e) {}
+            r.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+            if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) r.classList.add("anim");
+        })();
+    </script>
+    <link rel="stylesheet" href="website.css">
+    <link rel="stylesheet" href="fx.css">
+    <noscript><style>#loader{display:none}html.anim:not(.ready) .hero-content>*,html.anim:not(.ready) .hero-stage{opacity:1}</style></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <linearGradient id="lg-logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3c5"/><stop offset="1" stop-color="#087e8b"/></linearGradient>
+        <linearGradient id="lg-sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#ff9f2e"/></linearGradient>
+    </defs>
+    <symbol id="logo" viewBox="0 0 48 48">
+        <rect width="48" height="48" rx="15" fill="url(#lg-logo)"/>
+        <circle cx="32" cy="16.5" r="6.2" fill="url(#lg-sun)"/>
+        <path d="M7 28c4.2 0 4.2-3.4 8.4-3.4S19.6 28 23.8 28s4.2-3.4 8.4-3.4S36.4 28 40.6 28" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <path d="M7 36c4.2 0 4.2-3.4 8.4-3.4S19.6 36 23.8 36s4.2-3.4 8.4-3.4S36.4 36 40.6 36" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2.8 20c.6-3.5 3.2-5.4 6.2-5.4s5.6 1.9 6.2 5.4"/><path d="M16 4.7a3.4 3.4 0 0 1 0 6.6"/><path d="M18.2 14.9c1.8.7 2.9 2.3 3.2 5.1"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2 5.2-5.2 2 2-5.2z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3.5"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5-5-8.5 8.5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 9.2a2.8 2.8 0 0 0 0 5.6V17a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2.2a2.8 2.8 0 0 1 0-5.6V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"/><path d="M14.5 5.5v2M14.5 11v2M14.5 16.5v2"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.2 8h13.6l-1 12H6.2z"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 0 1 4.9.8c0 1.7-2.5 2-2.5 3.7"/><circle cx="12" cy="17.2" r=".7" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.6" r="2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H9.5L5 20v-4h-.5A.5.5 0 0 1 4 15.5z"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9.5 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3.5"/><path d="m16 8 4 4-4 4"/><path d="M20 12H9.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 8c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></symbol>
+</svg>
+
+
+<div id="loader" role="status" aria-label="Memuat Pantai Sendang Sikucing">
+    <div class="ld">
+        <div class="ld-logo"><i><svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo"/></svg></i>SENDANG</div>
+        <div class="ld-bar"><b id="ld-bar"></b></div>
+        <div class="ld-txt" id="ld-txt">Menyiapkan pantai 0%</div>
+    </div>
+</div>
+
+<div class="bg" aria-hidden="true">
+    <div class="sweep"></div>
+    <div class="blob a"></div><div class="blob b"></div><div class="blob c"></div>
+    <div class="waves"><i></i><i></i><i></i></div>
+    <div class="spot" id="spot"></div>
+    <div class="shape s-ring" data-speed=".10" style="left:6%;top:18%"><i style="--d:16s"></i></div>
+    <div class="shape s-tri" data-speed=".18" style="right:9%;top:30%"><i style="--d:13s;--dl:-3s"></i></div>
+    <div class="shape s-sq" data-speed=".08" style="left:14%;top:62%"><i style="--d:18s;--dl:-6s"></i></div>
+    <div class="shape s-emoji" data-speed=".14" style="right:16%;top:66%"><i style="--d:15s;--dl:-2s">🐚</i></div>
+    <div class="shape s-dot" data-speed=".22" style="left:42%;top:12%"><i style="--d:12s;--dl:-5s"></i></div>
+    <div class="shape s-emoji" data-speed=".16" style="right:5%;top:86%"><i style="--d:20s;--dl:-8s">⛵</i></div>
+    <div class="shape s-emoji" data-speed=".12" style="left:4%;top:88%"><i style="--d:17s;--dl:-1s">🌴</i></div>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="glow-wash" aria-hidden="true"></div>
+<div id="glow-rail" aria-hidden="true"></div>
+<div id="glow-orb" aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div><div id="cur-dot" aria-hidden="true"></div>
+
+<header class="header" id="header">
+    <nav class="navbar container">
+        <div class="nav-brand">
+            <button type="button" class="burger" id="burger" aria-label="Buka menu samping" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+            <a href="#home" class="logo">
+            <span class="logo-icon"><svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo"/></svg></span>
+            <span><strong>SENDANG</strong><small>SIKUCING BEACH</small></span>
+        </a>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="nav-links">
+            <li style="--i:0"><a href="#home">Beranda</a></li>
+            <li style="--i:1"><a href="#about">Tentang</a></li>
+            <li style="--i:2"><a href="#gallery">Galeri</a></li>
+            <li style="--i:3"><a href="#facilities">Fasilitas</a></li>
+            <li style="--i:4"><a href="#ticket">Tiket</a></li>
+            <li style="--i:5"><a href="#faq">FAQ</a></li>
+            <li style="--i:6"><a href="#location">Lokasi</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button type="button" class="user-chip" id="user-chip" aria-label="Buka profil akun">
+                <span class="avatar" id="user-avatar">?</span>
+                <span class="user-name" id="user-name">Akun</span>
+            </button>
+            <a href="#ticket" class="nav-button">Pesan Tiket ↗</a>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Ganti mode tampilan"><svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg><svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg></button>
+        </div>
+    </nav>
+    <div class="prog" aria-hidden="true"><i id="prog"></i><b id="prog-head"></b></div>
+</header>
+
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Menu samping" aria-hidden="true">
+    <div class="dr-head">
+        <a class="dr-brand" href="#home"><span class="logo-icon"><svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo"/></svg></span><span><b>SENDANG</b><small>SIKUCING BEACH</small></span></a>
+        <button class="x" id="drawer-x" aria-label="Tutup menu" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+
+    <button type="button" class="dr-user" id="side-user" aria-label="Buka profil akun">
+        <span class="dr-avatar" id="side-avatar">?</span>
+        <span class="dr-ut"><b id="side-user-name">Akun</b><small id="side-user-email">Profil saya</small></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg>
+    </button>
+
+    <nav class="dr-nav" aria-label="Menu utama">
+        <p class="dr-label" style="--i:0">JELAJAHI</p>
+        <a href="#home" style="--i:1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg><span>Beranda</span></a>
+        <a href="#about" style="--i:2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-compass"/></svg><span>Tentang</span></a>
+        <a href="#gallery" style="--i:3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg><span>Galeri</span></a>
+        <a href="#facilities" style="--i:4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg><span>Fasilitas</span></a>
+        <p class="dr-label" style="--i:5">TIKET &amp; PANTAI</p>
+        <a href="#crowd" style="--i:6"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg><span>Kondisi Pantai</span><em class="nav-badge" id="side-status" data-level="sepi"><i class="crowd-dot"></i><span id="side-status-text">...</span></em></a>
+        <a href="#ticket" style="--i:7"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ticket"/></svg><span>Info Tiket</span></a>
+        <a href="#booking" style="--i:8"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bag"/></svg><span>Pesan Tiket</span></a>
+        <p class="dr-label" style="--i:9">INFO</p>
+        <a href="#faq" style="--i:10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-help"/></svg><span>FAQ</span></a>
+        <a href="#location" style="--i:11"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg><span>Lokasi</span></a>
+        <a href="https://wa.me/6281330375171" target="_blank" rel="noopener noreferrer" style="--i:12"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><span>Hubungi Pengelola</span></a>
+    </nav>
+
+    <div class="dr-foot">
+        <div class="dr-theme" role="group" aria-label="Mode tampilan">
+            <button type="button" data-theme-set="light" aria-pressed="true" title="Mode cerah"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg><span class="dr-tl">Cerah</span></button>
+            <button type="button" data-theme-set="dark" aria-pressed="false" title="Mode gelap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><span class="dr-tl">Gelap</span></button>
+        </div>
+        <button type="button" class="dr-logout" id="side-logout"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-logout"/></svg><span>Keluar</span></button>
+    </div>
+</aside>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+        <a href="#crowd" class="crowd-chip" id="crowd-chip" data-level="sepi" aria-live="polite">
+            <i class="crowd-dot"></i><span id="crowd-chip-text">Memeriksa kondisi pantai...</span>
+        </a>
+        <span class="hero-label">WISATA BAHARI KABUPATEN KENDAL</span>
+        <p class="hero-greeting" id="hero-greeting"></p>
+        <h1 aria-label="Jelajahi Keindahan Pantai Sendang Sikucing"><span class="mask" aria-hidden="true"><span>Jelajahi Keindahan</span></span><span class="mask accent" aria-hidden="true"><span>Pantai Sendang Sikucing</span></span></h1>
+        <p>Nikmati keindahan panorama laut, hamparan pasir, dan suasana pantai yang menenangkan bersama orang-orang tersayang.</p>
+        <div class="hero-buttons">
+            <a href="#about" class="btn primary">Jelajahi Sekarang →</a>
+            <a href="#gallery" class="btn outline">Lihat Galeri</a>
+        </div>
+        <div class="hero-location">📍 Kabupaten Kendal, Jawa Tengah</div>
+    </div>
+    <div class="hero-stage" id="hero-stage" aria-hidden="true">
+        <div class="layer" data-depth=".05" style="top:-20px;right:-20px"><div class="fl sun-sys">
+            <div class="orbit orbit-back"><div class="ring"><i class="planet"></i></div></div>
+            <div class="sun-orb"></div>
+            <div class="orbit orbit-front"><div class="ring"><i class="planet"></i></div></div>
+        </div></div>
+        <div class="layer" data-depth=".07" style="bottom:80px;left:0"><div class="fl fl3"><div class="glass"><small>TIKET MASUK</small><strong>mulai <em>Rp5.000</em></strong><span class="glass-status" id="stage-status" data-level="sepi"><i class="crowd-dot"></i><span id="stage-status-text">Memeriksa...</span></span></div></div></div>
+        <div class="layer" data-depth="-.06" style="bottom:0;right:0"><div class="fl fl4"><div class="chip-wave"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-waves"/></svg></div></div></div>
+        <div class="layer" data-depth=".04" style="top:200px;right:0"><div class="fl fl2"><div class="glass"><small>LOKASI</small><strong>Kendal</strong><span class="glass-status">📍 Jawa Tengah</span></div></div></div>
+    </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Panorama Laut</span><span>Sunset Pantai</span><span>Spot Fotografi</span><span>Wisata Alam</span><span>Area Parkir</span><span>Warung Makan</span><span>Area Bersantai</span><span>Kendal, Jawa Tengah</span><span>Panorama Laut</span><span>Sunset Pantai</span><span>Spot Fotografi</span><span>Wisata Alam</span><span>Area Parkir</span><span>Warung Makan</span><span>Area Bersantai</span><span>Kendal, Jawa Tengah</span></div></div>
+
+<div class="container">
+    <div class="stats">
+        <div class="stat"><b data-count="3">3</b><span>Jenis tiket</span></div>
+        <div class="stat"><b data-count="6">6</b><span>Fasilitas wisata</span></div>
+        <div class="stat"><b data-count="4">4</b><span>Spot di galeri</span></div>
+        <div class="stat"><b data-count="500">500</b><span>Kapasitas pengunjung</span></div>
+    </div>
+</div>
+
+<section class="information">
+    <div class="container info-grid">
+        <div class="info-item reveal"><span>🌅</span><div><h3>Panorama Laut</h3><p>Pemandangan alam yang indah</p></div></div>
+        <div class="info-item reveal"><span>🏖️</span><div><h3>Suasana Pantai</h3><p>Tempat bersantai bersama keluarga</p></div></div>
+        <div class="info-item reveal"><span>📸</span><div><h3>Spot Fotografi</h3><p>Abadikan momen liburan</p></div></div>
+        <div class="info-item reveal"><span>🌴</span><div><h3>Wisata Alam</h3><p>Menikmati pesona pesisir</p></div></div>
+    </div>
+</section>
+
+<section class="section crowd" id="crowd">
+    <div class="container">
+        <div class="crowd-card reveal" id="crowd-card" data-level="sepi">
+            <div class="crowd-head">
+                <div>
+                    <span class="eyebrow">KONDISI PANTAI SAAT INI</span>
+                    <h2 id="crowd-badge">Memuat...</h2>
+                    <p id="crowd-message">Sedang memeriksa keramaian pantai.</p>
+                </div>
+                <div class="crowd-percent" id="crowd-percent">0%</div>
+            </div>
+
+            <div class="crowd-bar" id="crowd-bar" role="progressbar" aria-label="Tingkat keramaian pantai" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="crowd-fill" id="crowd-fill"></div>
+            </div>
+
+            <div class="crowd-meta">
+                <span id="crowd-count">0 / 500 pengunjung</span>
+                <span id="crowd-quota">Sisa kuota: -</span>
+            </div>
+
+            <ul class="crowd-legend">
+                <li><i class="lv-sepi"></i>Sepi: silakan datang</li>
+                <li><i class="lv-ramai"></i>Ramai: masih bisa</li>
+                <li><i class="lv-hampir"></i>Hampir penuh</li>
+                <li><i class="lv-penuh"></i>Penuh: tidak bisa datang</li>
+            </ul>
+
+            <div class="crowd-demo">
+                <label for="crowd-demo">Mode demo (data keramaian simulasi untuk tugas):</label>
+                <select id="crowd-demo">
+                    <option value="auto">Otomatis (sesuai hari &amp; jam)</option>
+                    <option value="sepi">Paksa: Sepi</option>
+                    <option value="ramai">Paksa: Ramai</option>
+                    <option value="penuh">Paksa: Penuh</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <div class="container about-grid">
+        <div class="about-images reveal">
+            <img class="about-main" loading="lazy" src="pantai-sendang-sikucing.jpeg" alt="Pantai Sendang Sikucing">
+            <img class="about-small" loading="lazy" src="pasir.jpg" alt="Pasir pantai">
+            <div class="image-tag">🌊 Pesona Wisata Bahari</div>
+        </div>
+        <div class="about-content reveal">
+            <span class="eyebrow">TENTANG DESTINASI</span>
+            <h2>Pesona Alam yang <span>Selalu Dirindukan</span></h2>
+            <p>Pantai Sendang Sikucing merupakan salah satu destinasi wisata bahari yang berada di Kabupaten Kendal, Jawa Tengah.</p>
+            <p>Pantai ini menawarkan suasana pesisir yang menarik untuk menikmati waktu bersama keluarga maupun teman. Pengunjung dapat menikmati panorama laut, hamparan pasir, dan suasana alam pantai.</p>
+            <ul>
+                <li>✓ Menikmati panorama laut</li>
+                <li>✓ Bersantai bersama keluarga</li>
+                <li>✓ Mengabadikan momen liburan</li>
+            </ul>
+            <a href="#gallery" class="text-link">Jelajahi Galeri →</a>
+        </div>
+    </div>
+</section>
+
+<section class="quote">
+    <div class="container">
+        <span>“</span>
+        <h2>Setiap Ombak Punya Cerita,<br>Setiap Pantai Punya Kenangan.</h2>
+        <p>Rasakan ketenangan dan keindahan Pantai Sendang Sikucing.</p>
+    </div>
+</section>
+
+<section class="section gallery" id="gallery">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span class="eyebrow">GALERI WISATA</span>
+            <h2>Keindahan dalam <span>Setiap Sudut</span></h2>
+            <p>Lihat berbagai pesona Pantai Sendang Sikucing melalui galeri berikut.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-card large reveal">
+                <img src="Breakwater-Sendang-Sikucing.jpg" loading="lazy" alt="Pemandangan pantai">
+                <div class="gallery-caption"><h3>Pesona Pantai</h3><p>Keindahan alam pesisir</p></div>
+            </div>
+            <div class="gallery-card reveal">
+                <img src="judul.jpg" loading="lazy" alt="Pemandangan pesisir">
+                <div class="gallery-caption"><h3>Panorama Alam</h3></div>
+            </div>
+            <div class="gallery-card reveal">
+                <img src="pasir.jpg" loading="lazy" alt="Hamparan pasir">
+                <div class="gallery-caption"><h3>Hamparan Pasir</h3></div>
+            </div>
+            <div class="gallery-card reveal">
+                <img src="matahari.jpg" loading="lazy" alt="Suasana matahari">
+                <div class="gallery-caption"><h3>Pesona Senja</h3></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section facilities" id="facilities">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span class="eyebrow">KENYAMANAN PENGUNJUNG</span>
+            <h2>Fasilitas <span>Wisata</span></h2>
+            <p>Informasi fasilitas yang dapat diperhatikan sebelum berkunjung. Ketersediaannya perlu dikonfirmasi kepada pengelola.</p>
+        </div>
+
+        <div class="facility-grid">
+            <article class="facility-card reveal"><span>🚗</span><h3>Area Parkir</h3><p>Area untuk memarkir kendaraan pengunjung.</p></article>
+            <article class="facility-card reveal"><span>🍜</span><h3>Warung Makan</h3><p>Tempat menikmati makanan dan minuman.</p></article>
+            <article class="facility-card reveal"><span>🚻</span><h3>Toilet</h3><p>Fasilitas sanitasi bagi pengunjung.</p></article>
+            <article class="facility-card reveal"><span>🕌</span><h3>Tempat Ibadah</h3><p>Fasilitas untuk kebutuhan beribadah.</p></article>
+            <article class="facility-card reveal"><span>📷</span><h3>Area Foto</h3><p>Abadikan momen bersama orang terdekat.</p></article>
+            <article class="facility-card reveal"><span>🌴</span><h3>Area Bersantai</h3><p>Nikmati suasana pantai dan pemandangan laut.</p></article>
+        </div>
+    </div>
+</section>
+
+<section class="ticket" id="ticket">
+    <div class="container ticket-grid">
+        <div>
+            <span class="eyebrow light">RENCANAKAN KUNJUNGAN</span>
+            <h2>Saatnya Membuat <span>Kenangan Baru</span></h2>
+            <p>Ingin berkunjung ke Pantai Sendang Sikucing? Hubungi pengelola untuk mendapatkan informasi terbaru mengenai tiket masuk, jam kunjungan, dan ketentuan wisata.</p>
+            <a href="https://wa.me/6281330375171" target="_blank" rel="noopener noreferrer" class="btn white">Hubungi Pengelola ↗</a>
+        </div>
+        <img src="matahari.jpg" loading="lazy" alt="Suasana pantai">
+    </div>
+</section>
+
+<section class="section booking" id="booking">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span class="eyebrow">PESAN TIKET</span>
+            <h2>Rencanakan <span>Liburanmu</span></h2>
+            <p>Pilih jenis dan jumlah tiket, lalu kirim pesanan melalui WhatsApp ke pengelola.</p>
+        </div>
+
+        <div class="price-grid reveal" id="price-grid">
+            <div class="price-card"><span>🎫</span><h3>Dewasa</h3><strong>Rp15.000</strong><small>per orang</small></div>
+            <div class="price-card"><span>🎒</span><h3>Pelajar</h3><strong>Rp10.000</strong><small>per orang</small></div>
+            <div class="price-card"><span>🧒</span><h3>Anak-anak</h3><strong>Rp5.000</strong><small>per orang</small></div>
+        </div>
+
+        <form id="booking-form" class="booking-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="visitor-name">Nama Lengkap</label>
+                    <input id="visitor-name" type="text" placeholder="Nama kamu" required>
+                </div>
+                <div class="form-group">
+                    <label for="visitor-phone">Nomor WhatsApp</label>
+                    <input id="visitor-phone" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx" required>
+                    <small class="field-error" id="phone-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="visit-date">Tanggal Kunjungan</label>
+                    <input id="visit-date" type="date" required>
+                    <small class="date-crowd" id="date-crowd" hidden></small>
+                </div>
+            </div>
+            <div class="form-group ticket-picker" id="ticket-picker">
+                <label>Jumlah Tiket</label>
+                <div class="ticket-row">
+                    <span class="ticket-name">Dewasa <small>Rp15.000</small></span>
+                    <div class="qty">
+                        <button type="button" class="qty-btn" data-target="qty-dewasa" data-step="-1" aria-label="Kurangi tiket dewasa">−</button>
+                        <input id="qty-dewasa" type="number" min="0" max="50" value="0" inputmode="numeric" aria-label="Jumlah tiket dewasa">
+                        <button type="button" class="qty-btn" data-target="qty-dewasa" data-step="1" aria-label="Tambah tiket dewasa">+</button>
+                    </div>
+                </div>
+                <div class="ticket-row">
+                    <span class="ticket-name">Pelajar <small>Rp10.000</small></span>
+                    <div class="qty">
+                        <button type="button" class="qty-btn" data-target="qty-pelajar" data-step="-1" aria-label="Kurangi tiket pelajar">−</button>
+                        <input id="qty-pelajar" type="number" min="0" max="50" value="0" inputmode="numeric" aria-label="Jumlah tiket pelajar">
+                        <button type="button" class="qty-btn" data-target="qty-pelajar" data-step="1" aria-label="Tambah tiket pelajar">+</button>
+                    </div>
+                </div>
+                <div class="ticket-row">
+                    <span class="ticket-name">Anak-anak <small>Rp5.000</small></span>
+                    <div class="qty">
+                        <button type="button" class="qty-btn" data-target="qty-anak" data-step="-1" aria-label="Kurangi tiket anak-anak">−</button>
+                        <input id="qty-anak" type="number" min="0" max="50" value="0" inputmode="numeric" aria-label="Jumlah tiket anak-anak">
+                        <button type="button" class="qty-btn" data-target="qty-anak" data-step="1" aria-label="Tambah tiket anak-anak">+</button>
+                    </div>
+                </div>
+                <div class="ticket-total">
+                    <span>Total harga</span>
+                    <strong id="ticket-total">Rp0</strong>
+                </div>
+                <small class="field-error" id="ticket-error">Pilih minimal 1 tiket.</small>
+                <small class="price-note">*Harga dapat berubah, konfirmasi ulang ke pengelola.</small>
+            </div>
+            <div class="form-group">
+                <label for="visitor-message">Pesan Tambahan</label>
+                <textarea id="visitor-message" rows="4" placeholder="Tulis pertanyaan kamu..."></textarea>
+            </div>
+            <button type="submit" class="btn primary submit-btn">Pesan Tiket via WhatsApp ↗</button>
+        </form>
+    </div>
+</section>
+
+<section class="section faq" id="faq">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span class="eyebrow">PERTANYAAN UMUM</span>
+            <h2>Sebelum <span>Berkunjung</span></h2>
+            <p>Beberapa hal yang sering ditanyakan calon pengunjung.</p>
+        </div>
+
+        <div class="faq-list reveal">
+            <details>
+                <summary>Berapa harga tiket masuk?</summary>
+                <p>Dewasa Rp15.000, pelajar Rp10.000, dan anak-anak Rp5.000 per orang. Harga dapat berubah sewaktu-waktu, jadi hubungi pengelola melalui WhatsApp untuk informasi terbaru.</p>
+            </details>
+            <details>
+                <summary>Kapan waktu terbaik untuk berkunjung?</summary>
+                <p>Pagi dan sore hari biasanya lebih nyaman karena cuaca tidak terlalu panas, dan sore hari cocok untuk menikmati suasana senja. Cek juga cuaca dan kondisi laut sebelum berangkat.</p>
+            </details>
+            <details>
+                <summary>Apa yang sebaiknya dibawa?</summary>
+                <p>Bawa pakaian ganti, topi atau payung, tabir surya, kamera, serta uang tunai secukupnya. Jaga kebersihan dan bawa kembali sampahmu.</p>
+            </details>
+            <details>
+                <summary>Bagaimana cara menuju lokasi?</summary>
+                <p>Gunakan tombol Google Maps pada bagian lokasi di bawah untuk mendapatkan rute dari posisimu.</p>
+            </details>
+            <details>
+                <summary>Apakah form di website ini sudah memesan tiket?</summary>
+                <p>Belum. Form hanya menyiapkan pesan pesanan tiket lewat WhatsApp untuk pengelola. Pembayaran dan konfirmasi dilakukan langsung dengan pengelola.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+<section class="section location" id="location">
+    <div class="container location-grid">
+        <div>
+            <span class="eyebrow">LOKASI WISATA</span>
+            <h2>Temukan Kami <span>di Kendal</span></h2>
+            <p>Pantai Sendang Sikucing berada di Kabupaten Kendal, Provinsi Jawa Tengah. Gunakan peta untuk mencari lokasi perjalanan.</p>
+            <p class="address">📍 Pantai Sendang Sikucing, Kabupaten Kendal, Jawa Tengah</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Pantai+Sendang+Sikucing+Kendal" target="_blank" rel="noopener noreferrer" class="btn primary">Buka Google Maps ↗</a>
+        </div>
+        <iframe
+            src="https://www.google.com/maps?q=Pantai%20Sendang%20Sikucing%20Kendal&output=embed"
+            title="Peta Pantai Sendang Sikucing"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<section class="section team">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span class="eyebrow">TIM PENGEMBANG</span>
+            <h2>Di Balik <span>Website Ini</span></h2>
+            <p>Website informasi wisata Pantai Sendang Sikucing.</p>
+        </div>
+
+        <div class="team-grid">
+            <article class="team-card reveal"><div>S</div><h3>Muhammad Sabil Nugroho</h3><p>Pengembang Website</p></article>
+            <article class="team-card reveal"><div>I</div><h3>Ihsan Nahar</h3><p>Web Designer</p></article>
+            <article class="team-card reveal"><div>D</div><h3>Darin Nuri Nafisa</h3><p>Quality Assurance</p></article>
+        </div>
+    </div>
+</section>
+
+<section class="final-cta">
+    <div class="container">
+        <span>🌊</span>
+        <h2>Keindahan Pantai Menantimu</h2>
+        <p>Jadikan Pantai Sendang Sikucing sebagai tujuan perjalanan berikutnya.</p>
+        <a href="#ticket" class="btn white">Rencanakan Liburan ↗</a>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon"><svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo"/></svg></span>
+                <span><strong>SENDANG</strong><small>SIKUCING BEACH</small></span>
+            </a>
+            <p>Media informasi dan pengenalan wisata bahari Pantai Sendang Sikucing, Kabupaten Kendal.</p>
+        </div>
+
+        <div>
+            <h3>Navigasi</h3>
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang</a>
+            <a href="#gallery">Galeri</a>
+            <a href="#facilities">Fasilitas</a>
+            <a href="#faq">FAQ</a>
+        </div>
+
+        <div>
+            <h3>Informasi</h3>
+            <a href="#ticket">Informasi Tiket</a>
+            <a href="#location">Lokasi</a>
+            <a href="#booking">Hubungi Kami</a>
+        </div>
+    </div>
+
+    <div class="follow container">
+        <h3>Ikuti Kami</h3>
+        <div class="social-links">
+            <a href="https://www.instagram.com/billskiee.28" target="_blank" rel="noopener noreferrer" aria-label="Instagram billskiee.28" title="Instagram @billskiee.28">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.3-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+            </a>
+            <a href="https://wa.me/6281330375171" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +62 813 3037 5171" title="WhatsApp +62 813 3037 5171">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.13 15.07l-.3-.18-3.1.82.83-3.02-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.2 3.9c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.07 3.3 5.1 4.5 2.52 1 3.03.8 3.57.75.55-.05 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.2-.24-.58-.49-.5-.67-.5h-.57Z"/></svg>
+            </a>
+        </div>
+    </div>
+
+    <div class="footer-bottom container">
+        <p>© <span id="current-year"></span> Pantai Sendang Sikucing.</p>
+        <button id="logout-button">Keluar dari Website ↗</button>
+    </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+    <button id="lightbox-close" aria-label="Tutup">×</button>
+    <button id="lightbox-prev" aria-label="Foto sebelumnya">‹</button>
+    <img id="lightbox-image" src="" alt="Foto galeri">
+    <button id="lightbox-next" aria-label="Foto berikutnya">›</button>
+</div>
+
+<div class="modal" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-title">
+    <div class="modal-card">
+        <button type="button" class="modal-close" id="profile-close" aria-label="Tutup">×</button>
+        <div class="profile-avatar" id="profile-avatar">?</div>
+        <h3 id="profile-title">Akun Saya</h3>
+        <dl class="profile-info">
+            <dt>Nama</dt><dd id="profile-name">-</dd>
+            <dt>Username</dt><dd id="profile-username">-</dd>
+            <dt>Email</dt><dd id="profile-email">-</dd>
+            <dt>Terdaftar</dt><dd id="profile-since">-</dd>
+        </dl>
+        <div class="modal-actions">
+            <button type="button" class="btn primary" id="profile-logout">Keluar</button>
+            <button type="button" class="btn danger" id="profile-delete">Hapus Akun</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal crowd-modal" id="crowd-modal" role="dialog" aria-modal="true" aria-labelledby="crowd-modal-title" data-level="penuh">
+    <div class="modal-card">
+        <button type="button" class="modal-close" id="crowd-modal-close" aria-label="Tutup">×</button>
+        <div class="crowd-modal-icon" id="crowd-modal-icon">🚫</div>
+        <h3 id="crowd-modal-title">Mohon Maaf, Pantai Penuh</h3>
+        <p class="crowd-modal-text" id="crowd-modal-text"></p>
+        <dl class="profile-info">
+            <dt>Waktu</dt><dd id="crowd-modal-date">-</dd>
+            <dt>Kepadatan</dt><dd id="crowd-modal-count">-</dd>
+        </dl>
+        <div class="modal-actions">
+            <button type="button" class="btn primary" id="crowd-modal-change">Pilih Tanggal Lain</button>
+            <button type="button" class="btn danger" id="crowd-modal-ok">Mengerti</button>
+        </div>
+    </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button id="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+<script src="fx.js"></script>
+<script src="keramaian.js"></script>
+<script src="website.js"></script>
+</body>
+</html> 

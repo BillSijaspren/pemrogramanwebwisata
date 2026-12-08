@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#063b45">
+
+    <title>Daftar | Pantai Sendang Sikucing</title>
+
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background">
+        <div class="overlay"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+    </div>
+
+    <main class="login-wrapper">
+
+        <section class="login-card">
+
+            <div class="brand">
+                <div class="brand-icon">🌊</div>
+                <div class="brand-text">
+                    <h2>SENDANG SIKUCING</h2>
+                    <p>WISATA BAHARI KENDAL</p>
+                </div>
+            </div>
+
+            <div class="welcome">
+                <span class="welcome-label">BUAT AKUN BARU</span>
+                <h1>Daftar Dulu, Yuk!</h1>
+                <p>Buat akun untuk bisa masuk dan menjelajahi website wisata Pantai Sendang Sikucing.</p>
+            </div>
+
+            <form id="register-form" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <div class="input-box">
+                        <span class="input-icon">🙂</span>
+                        <input type="text" id="name" placeholder="Nama lengkap kamu" autocomplete="name" required>
+                    </div>
+                    <small class="field-error" id="error-name"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <div class="input-box">
+                        <span class="input-icon">👤</span>
+                        <input type="text" id="username" placeholder="Contoh: sabil_01" autocomplete="username" required>
+                    </div>
+                    <small class="field-error" id="error-username"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-box">
+                        <span class="input-icon">✉️</span>
+                        <input type="email" id="email" placeholder="nama@email.com" autocomplete="email" required>
+                    </div>
+                    <small class="field-error" id="error-email"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-box">
+                        <span class="input-icon">🔒</span>
+                        <input type="password" id="password" placeholder="Minimal 6 karakter" autocomplete="new-password" required>
+                        <button type="button" class="show-password" id="toggle-password" aria-label="Tampilkan password">👁</button>
+                    </div>
+                    <div class="strength" id="strength" data-level="0">
+                        <span></span><span></span><span></span>
+                        <em id="strength-label"></em>
+                    </div>
+                    <small class="field-error" id="error-password"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm">Ulangi Password</label>
+                    <div class="input-box">
+                        <span class="input-icon">🔐</span>
+                        <input type="password" id="confirm" placeholder="Ketik ulang password" autocomplete="new-password" required>
+                    </div>
+                    <small class="field-error" id="error-confirm"></small>
+                </div>
+
+                <p id="error-message" class="error-message" role="alert"></p>
+
+                <button type="submit" class="login-button" id="register-button">
+                    <span>DAFTAR SEKARANG</span>
+                    <span class="arrow">→</span>
+                </button>
+
+            </form>
+
+            <p class="switch-auth">Sudah punya akun? <a href="index.html">Masuk di sini</a></p>
+
+            <div class="divider">
+                <span></span>
+                <p>EXPLORE THE BEAUTY OF NATURE</p>
+                <span></span>
+            </div>
+
+            <div class="bottom-text">
+                <p>© 2026 Pantai Sendang Sikucing</p>
+                <p>Kendal, Jawa Tengah</p>
+            </div>
+
+        </section>
+
+        <div class="side-caption">
+            <span class="caption-line"></span>
+            <p>DISCOVER THE BEAUTY OF SENDANG SIKUCING</p>
+        </div>
+
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>
